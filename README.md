@@ -15,28 +15,36 @@ The primary goal is to help business owners and management make informed, data-d
 
 ## Dataset Information
 
-**Dataset:** Online Retail Dataset
+**Dataset:** Online Retail
 
-**Source:** [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online+retail)
+**Source:** [UCI Machine Learning Repository – Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail)
 
-**Period:** December 2010 – December 2011
+**Original Dataset Size:** 541,909 records
 
-**Original Records:** 541,909 rows
+**Dataset Period:** 1 December 2010 – 9 December 2011
 
-**Data Type:** E-commerce transaction records
+**Business Context:**
+The dataset contains historical transactions from a UK-based and registered non-store online retailer. The company mainly sells unique all-occasion gifts, and many of its customers are wholesalers.
 
-### Key Columns
+**Dataset Structure:**
+- InvoiceNo: Transaction identifier
+- StockCode: Product identifier
+- Description: Product name
+- Quantity: Number of items per transaction
+- InvoiceDate: Transaction date and time
+- UnitPrice: Product price per unit (GBP)
+- CustomerID: Customer identifier
+- Country: Customer's country
 
-| Column | Description |
-|---|---|
-| InvoiceNo | Transaction invoice number |
-| StockCode | Product identifier |
-| Description | Product description |
-| Quantity | Number of items purchased |
-| InvoiceDate | Transaction date and time |
-| UnitPrice | Price per unit |
-| CustomerID | Customer identifier |
-| Country | Customer's country |
+**Data Preparation:**
+- Original records: 541,909
+- Exact duplicate records removed: 5,268
+- Cleaned records: 536,641
+- Missing CustomerID and Description values were retained where appropriate.
+- Unusual transactions, cancellations and accounting adjustments were investigated and classified separately.
+
+**Data Note:**
+Although the UCI dataset documentation reports no missing values, the imported dataset contained missing CustomerID and Description values. Data quality findings in this project are based on direct investigation of the imported source file.
 
 ### Revenue Calculation
 
