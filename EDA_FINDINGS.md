@@ -246,6 +246,8 @@ Several products demonstrated different demand patterns:
 - This represented approximately 95.1% of its total recorded quantity.
 - Subsequent monthly quantities were considerably lower.
 
+The sales quantities of both products were heavily concentrated in individual invoices. This highlights the importance of examining invoice-level distribution alongside total product sales when evaluating demand.
+
 **ASSORTED FLOWER COLOUR LEIS (84212)**
 
 - Recorded sales across multiple months and invoices.
@@ -314,7 +316,7 @@ Products with the highest cancellation quantities included:
 | FAIRY CAKE FLANNEL ASSORTED COLOUR | 21108 | -3,150 |
 | WHITE HANGING HEART T-LIGHT HOLDER | 85123A | -2,578 |
 
-The cancellation rate comparison identified several products with high cancellation-to-sales quantity ratios.
+The following products recorded the highest cancellation-to-sales quantity ratios:
 
 | Product | Regular Quantity | Cancelled Quantity | Cancellation Rate |
 |---|---:|---:|---:|
@@ -348,7 +350,7 @@ The analysis ranked the top five products by quantity and revenue within each co
 
 **United Kingdom**
 
-- PAPER CRAFT, LITTLE BIRDIE recorded the highest quantity at 80,995 units.
+- The total recorded sales quantity of PAPER CRAFT, LITTLE BIRDIE came entirely from the UK market, with 80,995 units.
 - MEDIUM CERAMIC TOP STORAGE JAR ranked second with 77,036 units.
 
 **Australia**
@@ -437,3 +439,4 @@ Products with unstable monthly sales quantities should be monitored carefully. B
 - Average Selling Price does not represent profit margin because product costs and operating expenses are unavailable.
 - Historical sales patterns do not guarantee future demand.
 - The analysis identifies observed patterns but does not establish the causes of customer purchasing behaviour or cancellations.
+- The dataset includes wholesale customers, but individual transactions cannot be reliably classified as wholesale purchases based on quantity alone.
