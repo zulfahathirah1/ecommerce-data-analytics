@@ -440,3 +440,216 @@ Products with unstable monthly sales quantities should be monitored carefully. B
 - Historical sales patterns do not guarantee future demand.
 - The analysis identifies observed patterns but does not establish the causes of customer purchasing behaviour or cancellations.
 - The dataset includes wholesale customers, but individual transactions cannot be reliably classified as wholesale purchases based on quantity alone.
+
+# Phase 3.3: Customer Behaviour Analysis
+
+## 3.3.1 Customer Purchase Overview
+
+The customer purchase overview was conducted to understand the overall purchasing activity and revenue contribution of identified customers.
+
+The analysis included regular paid transactions with non-null CustomerID.
+
+**Key Findings:**
+
+| Metric | Result |
+|---|---:|
+| Identified customers | 4,338 |
+| Unique regular paid invoices | 18,532 |
+| Total revenue | £8,887,208.89 |
+| Average invoices per customer | 4.27 |
+| Average revenue per invoice | £479.56 |
+| Average revenue per customer | £2,048.69 |
+
+**Interpretation:**
+
+- A total of 4,338 identified customers generated £8,887,208.89 in revenue.
+- These customers recorded 18,532 unique regular paid invoices.
+- On average, each identified customer made approximately 4.27 purchases during the dataset period.
+- Average revenue per invoice was £479.56, while average accumulated revenue per customer was £2,048.69.
+
+These figures provide an overview of customer purchasing activity and revenue contribution within the observation period.
+
+## 3.3.2 Repeat vs One-Time Customers
+
+Customers were classified according to their number of unique regular paid invoices.
+
+- One-time customers: Customers with exactly one invoice.
+- Repeat customers: Customers with more than one invoice.
+
+**Key Findings:**
+
+| Customer Type | Customers | Percentage |
+|---|---:|---:|
+| Repeat customers | 2,845 | 65.58% |
+| One-time customers | 1,493 | 34.42% |
+| **Total** | **4,338** | **100%** |
+
+**Interpretation:**
+
+- Repeat customers represented 65.58% of identified customers.
+- One-time customers accounted for 34.42%.
+- The majority of identified customers made more than one purchase during the dataset period.
+- However, 1,493 one-time customers represent a potential opportunity for customer retention and reactivation.
+
+**Business Recommendations:**
+
+- Maintain engagement with repeat customers through loyalty programmes and customer retention initiatives.
+- Consider targeted promotions to encourage one-time customers to make additional purchases.
+
+## 3.3.3 Customer Purchase Frequency
+
+Customers were grouped according to their number of unique invoices to understand purchasing frequency.
+
+The following categories were applied:
+
+- One-time customer: 1 invoice.
+- Low-frequency repeat: 2–5 invoices.
+- Medium-frequency repeat: 6–10 invoices.
+- High-frequency repeat: More than 10 invoices.
+
+**Key Findings:**
+
+| Customer Type | Customers | Percentage |
+|---|---:|---:|
+| Low-frequency repeat | 1,973 | 45.48% |
+| One-time customer | 1,493 | 34.42% |
+| Medium-frequency repeat | 535 | 12.33% |
+| High-frequency repeat | 337 | 7.77% |
+| **Total** | **4,338** | **100%** |
+
+**Interpretation:**
+
+- Low-frequency repeat customers represented the largest segment, accounting for 45.48% of identified customers.
+- One-time customers represented 34.42%, indicating an opportunity to encourage additional purchases.
+- Medium-frequency repeat customers accounted for 12.33%.
+- High-frequency repeat customers represented only 7.77% of identified customers.
+
+**Business Recommendations:**
+
+- Encourage one-time customers to make a second purchase through targeted promotions.
+- Develop loyalty initiatives to increase purchase frequency among low-frequency repeat customers.
+- Maintain engagement with medium-frequency and high-frequency customers through relevant product recommendations and retention strategies.
+
+## 3.3.4 Customer Spending Analysis
+
+Customer spending was analysed by calculating total spending, purchase frequency and average spending per invoice for each identified customer.
+
+**Examples of Customer Spending:**
+
+| Customer ID | Total Spending (£) | Invoices | Average per Invoice (£) |
+|---|---:|---:|---:|
+| 14646 | 280,206.02 | 73 | 3,838.44 |
+| 18102 | 259,657.30 | 60 | 4,327.62 |
+| 17450 | 194,390.79 | 46 | 4,225.89 |
+| 16446 | 168,472.50 | 2 | 84,236.25 |
+| 14911 | 143,711.17 | 201 | 714.98 |
+
+**Interpretation:**
+
+- Customer 14646 recorded the highest total spending among the customers shown, contributing £280,206.02 across 73 invoices.
+- Customer 14911 recorded 201 invoices, demonstrating high purchase frequency, but had a lower average invoice value of £714.98.
+- Customer 16446 generated £168,472.50 from only two invoices, resulting in an average invoice value of £84,236.25.
+- These results demonstrate that customer spending and purchase frequency represent different purchasing behaviours.
+
+A customer with high total spending does not necessarily have the highest purchase frequency, while a customer with fewer invoices may still generate substantial revenue.
+
+## 3.3.5 Top Valuable Customers
+
+The top 10 customers were ranked based on total spending to identify customers contributing the highest revenue.
+
+**Key Findings:**
+
+| Rank | Customer ID | Total Spending (£) | Invoices | Average per Invoice (£) |
+|---:|---|---:|---:|---:|
+| 1 | 14646 | 280,206.02 | 73 | 3,838.44 |
+| 2 | 18102 | 259,657.30 | 60 | 4,327.62 |
+| 3 | 17450 | 194,390.79 | 46 | 4,225.89 |
+| 4 | 16446 | 168,472.50 | 2 | 84,236.25 |
+| 5 | 14911 | 143,711.17 | 201 | 714.98 |
+| 6 | 12415 | 124,914.53 | 21 | 5,948.31 |
+| 7 | 14156 | 117,210.08 | 55 | 2,131.09 |
+| 8 | 17511 | 91,062.38 | 31 | 2,937.50 |
+| 9 | 16029 | 80,850.84 | 63 | 1,283.35 |
+| 10 | 12346 | 77,183.60 | 1 | 77,183.60 |
+
+**Interpretation:**
+
+- Customer 14646 ranked first, contributing £280,206.02 in total spending.
+- Customer 18102 ranked second with £259,657.30.
+- Customer 14911 recorded the highest purchase frequency among the top 10 customers, with 201 invoices.
+- Customer 12346 generated £77,183.60 from a single invoice, demonstrating that a customer can rank highly in total spending despite having low purchase frequency.
+- Customer 16446 also recorded substantial total spending despite having only two invoices.
+
+**Business Recommendations:**
+
+- Prioritise customer retention initiatives for customers contributing high total revenue.
+- Consider personalised rewards and loyalty programmes for frequent purchasers.
+- Monitor customers with high average invoice values because their revenue contribution may be concentrated in relatively few transactions.
+
+## 3.3.6 Customer Segmentation
+
+Customer segmentation was conducted using two dimensions:
+
+1. **Monetary Value:** Total spending per customer.
+2. **Purchase Frequency:** Number of unique invoices per customer.
+
+Median values were used as thresholds to classify customers into four segments.
+
+**Segmentation Thresholds:**
+
+| Metric | Median | High | Low |
+|---|---:|---|---|
+| Total spending | £668.57 | Above £668.57 | £668.57 or below |
+| Total invoices | 2 | More than 2 invoices | 2 invoices or fewer |
+
+**Key Findings:**
+
+| Customer Segment | Customers | Percentage |
+|---|---:|---:|
+| Low-value occasional | 1,884 | 43.43% |
+| High-value frequent | 1,725 | 39.76% |
+| High-value occasional | 444 | 10.24% |
+| Low-value frequent | 285 | 6.57% |
+| **Total** | **4,338** | **100%** |
+
+**Interpretation:**
+
+- Low-value occasional customers represented the largest segment, accounting for 43.43% of identified customers.
+- High-value frequent customers represented 39.76%, indicating a substantial group of customers with both relatively high spending and frequent purchases.
+- High-value occasional customers accounted for 10.24%. Although they purchased less frequently, their total spending was relatively high.
+- Low-value frequent customers represented 6.57%. These customers purchased frequently but generated relatively low accumulated spending.
+
+**Business Recommendations:**
+
+- **Low-value occasional customers:** Encourage repeat purchases through targeted promotions and relevant product recommendations.
+- **High-value frequent customers:** Prioritise retention through loyalty programmes, personalised rewards and exclusive offers.
+- **High-value occasional customers:** Encourage more frequent purchases through follow-up campaigns and complementary product recommendations.
+- **Low-value frequent customers:** Explore product bundles and cross-selling opportunities to increase average invoice value.
+
+The median-based segmentation provides a relative comparison of customer spending and purchase frequency within the dataset. It does not represent a universal definition of customer value.
+
+## Overall Customer Behaviour Findings
+
+The customer behaviour analysis identified several important purchasing patterns:
+
+1. Most identified customers made repeat purchases, representing 65.58% of the customer base.
+2. Low-frequency repeat customers formed the largest purchase-frequency category.
+3. Customer spending varied considerably, with some customers generating substantial revenue from relatively few invoices.
+4. The top 10 customers contributed different levels of revenue and demonstrated different purchasing frequencies.
+5. Median-based segmentation identified a substantial group of high-value frequent customers, representing 39.76% of identified customers.
+
+**Overall Business Recommendations:**
+
+- Strengthen retention strategies for high-value frequent customers.
+- Encourage one-time and low-frequency customers to make additional purchases.
+- Explore opportunities to increase average invoice value through complementary products and product bundles.
+- Monitor customer spending and purchasing frequency to identify changes in customer behaviour.
+
+**Analysis Limitations:**
+
+- Customer-level analysis includes only regular paid transactions with non-null CustomerID.
+- Customers without CustomerID are excluded and therefore are not represented in customer-level metrics.
+- Purchase frequency is measured using unique invoice numbers rather than individual product lines.
+- The dataset covers December 2010 to 9 December 2011. One-time customers cannot automatically be classified as churned or inactive customers.
+- Median-based customer segments are relative to the observed dataset and do not establish future customer value.
+- Revenue represents sales revenue, not profit, as product costs and operating expenses are unavailable.
